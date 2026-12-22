@@ -61,5 +61,6 @@ tests/fixtures/gen.sh --check  # check each fixture has its intended defect
 ### Commits
 
 - Commits and PR titles follow [Conventional Commits](https://www.conventionalcommits.org).
-- [release-please](https://github.com/googleapis/release-please) keeps a release PR open, with the version bump and `CHANGELOG.md` derived from those commits.
+- [release-please](https://github.com/googleapis/release-please) keeps a release PR open.
+  The commits decide the version bump, and `CHANGELOG.md` lists the merged PRs, grouped by the type in their title.
   Merging it tags a release.
