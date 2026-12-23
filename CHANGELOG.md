@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.10.1 (2026-12-23)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### 👷 CI
+* ci: list only PRs in the changelog by @will-molloy in https://github.com/will-molloy/video-tools/pull/33
+
+
+**Full Changelog**: https://github.com/will-molloy/video-tools/compare/v0.10.0...v0.10.1
+
 ## 0.10.0 (2026-11-28)
 
 ## What's Changed
